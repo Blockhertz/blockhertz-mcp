@@ -9,6 +9,15 @@ An MCP (Model Context Protocol) server that brings Blockhertz's AI blockchain to
 - **audit** — security audit (Solidity, Rust, Vyper, Move)
 - **gas** — gas optimization (Solidity)
 
+| Tool | Required inputs |
+| --- | --- |
+| `audit` | `code`, `language` (Solidity, Rust, Vyper, Move) |
+| `gas` | `code` (Solidity) |
+
+## Requirements
+
+- Node.js 18 or newer
+
 ## Quick Start
 
 ### VS Code (GitHub Copilot)
